@@ -1,6 +1,6 @@
 // Tagwerk offline: Seite zuerst aus dem Netz (damit Updates ankommen), sonst aus dem Speicher.
 // Alles andere (Code mit Hash im Namen, Icons) zuerst aus dem Speicher.
-const CACHE = 'tagwerk-v10';
+const CACHE = 'tagwerk-v11';
 self.addEventListener('install', (e) => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', 'manifest.webmanifest', 'icon-192.png'])));
